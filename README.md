@@ -34,7 +34,7 @@ BaatBuddy-AI/
 ## 🛠 Installation
 
 1️⃣ **Clone the repository**
-git clone https://github.com/ghostempireis/BaatBuddy-AI.git
+git clone https://github.com/ghostempireis/Vaani-AI.git
 cd BaatBuddy-AI
 2️⃣ Install dependencies
 
@@ -61,7 +61,9 @@ You: Hello BaatBuddy
 BaatBuddy: Hello! Main aapka personal AI assistant hoon. Aapse baat karke accha laga.
 ## 📜 License
 This project is licensed under the MIT License – see the LICENSE file for details.
+## 💡 Author
+Ranjan Kumar 
+🚀 Passionate about Cybersecurity & AI  
+📧 Email - ranjan.osint@gmail.com
 
-💻 Author
-Ranjan Kumar
-AI & Cybersecurity Enthusiast
+LinkedIn profile -https://www.linkedin.com/in/ranjanchauhan-cybersec/
