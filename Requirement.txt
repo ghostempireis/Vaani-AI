@@ -1,0 +1,7 @@
+SpeechRecognition==3.9.0
+gTTS==2.3.2
+pygame==2.4.0
+PyAudio==0.2.13
+openai==1.28.0
+tk==0.1.0
+requests==2.31.0
